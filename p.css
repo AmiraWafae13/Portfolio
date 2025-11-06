@@ -28,7 +28,6 @@ body {
   min-height: 100vh;
   background-color: var(--bgcolor);
   color: var(--text-color);
-  padding-top: 10px 15%;
   cursor: pointer;
   width: 100%;
 
@@ -41,7 +40,7 @@ header {
   left: 0;
   width: 100%;
   margin: auto;
-  padding: 10px 15%;
+  padding: 10px 25%;
   background-color: var(--bgcolor);
   display: flex;
   align-items: center;
@@ -66,21 +65,20 @@ header {
 }
 
 .menu a {
-  font-size: 17px;
+  font-size: 15px;
   text-decoration: none;
   font-weight: 500;
   color: var(--text-color);
-  /* padding: 10px; */
   transition: color 0.3s ease;
 
 }
 .menu a:hover {
   color: var(--primary-color);
-  font-size: 15px;
+  font-size: 14px;
 }
 .logo {
   color: var(--second-color);
-  font-size: 30px;
+  font-size: 25px;
   font-weight: 700;
   text-decoration: none;
   transition: color 0.3;
@@ -127,14 +125,15 @@ header {
 .show{
   display: flex;
 }
-.humberger-menu{
+.humberger-menu-icon{
   display: none;
 }
 
 /* ========== MAIN ========== */
 main {
-  padding-top: 2em;
   width: 100%;
+  padding: 3rem 20%;
+
 }
 
 .home,
@@ -150,7 +149,7 @@ main {
 /* Typography */
 h1 {
   color: var(--header-color);
-  font-size: 40px;
+  font-size: 35px;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -176,8 +175,8 @@ p {
 .description {
   max-width: 100%;
   width: 90%;
-  margin: auto;
-  padding: 10px 15%;
+  /* margin: auto; */
+  /* padding: 10px 15%; */
 }
 
 .description p,
@@ -197,9 +196,11 @@ p {
 .btn-box {
   display: flex;
   flex-wrap: wrap;
-
   gap: 15px;
   margin-top: 20px;
+  /* align-items: center; */
+  /* justify-content: center; */
+
 }
 
 .btn-box a {
@@ -247,7 +248,7 @@ p {
 /* ========== QUOTE BOX ========== */
 .inspiring {
   padding-top: 100px;
-  margin: 0 auto;
+  /* margin: 0 auto; */
   font-size: 16px;
   letter-spacing: 0.3px;
   text-transform: capitalize;
@@ -256,10 +257,11 @@ p {
   justify-items: center;
 }
 
-
-#H1_quote {
-  font-size: 38px;
+fieldset{
+  padding: 20px ;
 }
+
+
 
 #New {
   background-color: #d5c6fd;
@@ -380,7 +382,7 @@ footer {
     font-size: 12px;
     margin-left: auto;
   }
-  .humberger-menu{
+  .humberger-menu-icon{
     display: block;
     visibility: visible;
     font-size: 24px;
@@ -402,12 +404,8 @@ footer {
     font-size: 18px;
   }
 
-  h1 {
-    font-size: 36px;
-  }
-
   h2 {
-    font-size: 28px;
+    font-size: 30px;
   }
 
   h3,

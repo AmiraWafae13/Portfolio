@@ -3,8 +3,8 @@ let btn = document.querySelector("#scrollUp-btn");
 
 window.onscroll = function(){
 
-console.log(window.scrollY);
-if(window.scrollY >= 200){
+// console.log(window.scrollY);
+if(window.scrollY >= 150){
     btn.style.display = "block";
 } 
 else {
@@ -23,6 +23,6 @@ btn.onclick = function(){
         })
 
 
-        console.log("scrolling");
+        // console.log("scrolling");
     
 };
